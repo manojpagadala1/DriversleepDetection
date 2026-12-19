@@ -5,6 +5,11 @@ through a webcam. It uses MediaPipe Face Mesh landmarks and the Eye Aspect
 Ratio (EAR). If the eyes remain below the configured EAR threshold for a
 sustained period, an audio alarm is played.
 
+The repository also includes a static project information page
+(`public/index.html`)
+that can be hosted on Vercel. It does not run the detector or access a webcam;
+the Python application must run locally on a computer with a webcam.
+
 > **Safety notice:** This is an educational prototype, not a certified driver
 monitoring or safety system. It can miss drowsiness or produce false alarms.
 Never rely on it to decide whether it is safe to drive. If tired, stop in a
@@ -84,6 +89,9 @@ Driver-Drowsiness-Detection/
 ├── alarm.py
 ├── alarm.wav
 ├── requirements.txt
+├── public/
+│   └── index.html
+├── vercel.json
 ├── README.md
 └── .gitignore
 ```
